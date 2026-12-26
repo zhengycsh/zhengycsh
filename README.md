@@ -46,11 +46,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/zhengycsh/bananapai-radar"><b>bananapai-radar</b></a> · 17 权威源 / 20 大佬 / 3h 推飞书
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/zhengycsh/bananapai-creator-rules"><b>bananapai-creator-rules</b></a> · 5 条铁律 / 18 组对照
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/zhengycsh/bananapai-creator-ops"><b>bananapai-creator-ops</b></a> · 漏斗复盘 / 协议闸门
+  <a href="https://github.com/zhengycsh/bananapai-radar"><b>bananapai-radar</b></a> · 热点雷达
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/zhengycsh/bananapai-creator-rules"><b>bananapai-creator-rules</b></a> · 红笔去 AI 味
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/zhengycsh/bananapai-creator-ops"><b>bananapai-creator-ops</b></a> · 漏斗与打包
 </p>
 
 <br />
